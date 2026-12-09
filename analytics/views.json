@@ -222,10 +222,11 @@
     ]
   },
   "guide:商城系统说明": {
-    "count": 2,
+    "count": 3,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
-      "1bb862d717b1e513301df08694aab9a2c1b0b2813d8148afdb8956f703021c48"
+      "1bb862d717b1e513301df08694aab9a2c1b0b2813d8148afdb8956f703021c48",
+      "0ef81b92bba0085cff83395dda3a580f15de74c3c35049617276c33d49d10a50"
     ]
   },
   "guide:商城优惠券说明": {
