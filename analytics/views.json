@@ -263,5 +263,11 @@
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
       "10158f091194985bed67c22606456148db3ec1980215cefd7516e1ac867fc738"
     ]
+  },
+  "template:Exclusive": {
+    "count": 1,
+    "ips": [
+      "2fa12bf85873d46999cca4489b83a330d18db9e936ca20bebf7220ea979690af"
+    ]
   }
 }
