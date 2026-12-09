@@ -227,10 +227,11 @@
     ]
   },
   "guide:商城优惠券说明": {
-    "count": 2,
+    "count": 3,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
-      "c89a6e25fb39c1b31208f4c181cb6eed9c4c9b4f18a38f98934e27f608d97efa"
+      "c89a6e25fb39c1b31208f4c181cb6eed9c4c9b4f18a38f98934e27f608d97efa",
+      "c5ac980be752cf119037f00f6ef268f1c141e40642775672d768f6d8d01ff2d9"
     ]
   },
   "guide:商城权益卡与装扮": {
