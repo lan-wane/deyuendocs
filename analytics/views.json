@@ -234,11 +234,12 @@
     ]
   },
   "guide:商城权益卡与装扮": {
-    "count": 3,
+    "count": 4,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
       "49b44df43f39788ed5ebea5acd4f112d73b3bc1870ba6ee4e293afd794df7f41",
-      "1e8d0f9c0af98a574a013cb4c92720b99d0e529191436a3f39a590c3c42a0ced"
+      "1e8d0f9c0af98a574a013cb4c92720b99d0e529191436a3f39a590c3c42a0ced",
+      "a7eb30fe8f0627cf83e86d217f983f30a26dcba76b24efa32481235b3bab56eb"
     ]
   },
   "guide:商城购买结算": {
