@@ -214,9 +214,10 @@
     ]
   },
   "about:v1.6.0": {
-    "count": 1,
+    "count": 2,
     "ips": [
-      "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4"
+      "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
+      "87f7a64093308321aef3eee069fbd20b2c4b364df61789cab8fd610649936ffb"
     ]
   },
   "guide:商城系统说明": {
