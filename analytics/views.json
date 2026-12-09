@@ -277,5 +277,11 @@
     "ips": [
       "2fa12bf85873d46999cca4489b83a330d18db9e936ca20bebf7220ea979690af"
     ]
+  },
+  "about:v1.7.0": {
+    "count": 1,
+    "ips": [
+      "4c3447c283c99ccf23ead130ffdc69bc9e6f90ab8448a767b30f35db2b197e51"
+    ]
   }
 }
