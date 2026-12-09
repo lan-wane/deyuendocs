@@ -274,9 +274,10 @@
     ]
   },
   "template:Exclusive": {
-    "count": 1,
+    "count": 2,
     "ips": [
-      "2fa12bf85873d46999cca4489b83a330d18db9e936ca20bebf7220ea979690af"
+      "2fa12bf85873d46999cca4489b83a330d18db9e936ca20bebf7220ea979690af",
+      "195b861d8b9994f9f9a07fdfb3164138cf8ed7d905ec658dc8ed46727ef6de4d"
     ]
   },
   "about:v1.7.0": {
