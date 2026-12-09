@@ -266,10 +266,11 @@
     ]
   },
   "about:tracker1.2.0": {
-    "count": 2,
+    "count": 3,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
-      "10158f091194985bed67c22606456148db3ec1980215cefd7516e1ac867fc738"
+      "10158f091194985bed67c22606456148db3ec1980215cefd7516e1ac867fc738",
+      "38b2afbf5b4ddb9e203431c58de2c2dfcc2a16053450ae8943c064448a6fcb9a"
     ]
   },
   "template:Exclusive": {
