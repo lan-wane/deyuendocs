@@ -244,10 +244,11 @@
     ]
   },
   "guide:商城购买结算": {
-    "count": 2,
+    "count": 3,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
-      "c8b919dbbd286aa606187d2b90f365a04383188cbd20157eda9e68c587c8b21d"
+      "c8b919dbbd286aa606187d2b90f365a04383188cbd20157eda9e68c587c8b21d",
+      "4c3447c283c99ccf23ead130ffdc69bc9e6f90ab8448a767b30f35db2b197e51"
     ]
   },
   "about:v1.8.0": {
