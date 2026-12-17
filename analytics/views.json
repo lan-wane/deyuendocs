@@ -312,9 +312,10 @@
     ]
   },
   "about:v1.7.0": {
-    "count": 1,
+    "count": 2,
     "ips": [
-      "4c3447c283c99ccf23ead130ffdc69bc9e6f90ab8448a767b30f35db2b197e51"
+      "4c3447c283c99ccf23ead130ffdc69bc9e6f90ab8448a767b30f35db2b197e51",
+      "81edd60ea6b835431b2d24177e35a167939eaa204cd18a338e5508de83229ee2"
     ]
   }
 }
