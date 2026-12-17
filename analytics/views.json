@@ -232,11 +232,12 @@
     ]
   },
   "about:v1.6.0": {
-    "count": 3,
+    "count": 4,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
       "87f7a64093308321aef3eee069fbd20b2c4b364df61789cab8fd610649936ffb",
-      "ac9bed8277a295a979f4785d23ddfffdb97e67cd57b841989c9b25e2ede78fa3"
+      "ac9bed8277a295a979f4785d23ddfffdb97e67cd57b841989c9b25e2ede78fa3",
+      "983c69ab7e055990b292e4b55183ddd40f19fdc9f4d2765a883638333f5c92b7"
     ]
   },
   "guide:商城系统说明": {
