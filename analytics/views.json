@@ -61,7 +61,7 @@
     ]
   },
   "rules:admin": {
-    "count": 9,
+    "count": 10,
     "ips": [
       "dacc8838ed78bf6ce54c1cfa8569b28446c6f69cccf3de097937758576d05df3",
       "e76be04489454f612bff906e4aadb18b747343c3496be5e8978e288759c33c9d",
@@ -71,7 +71,8 @@
       "d8d62ffcb5090bb62a5fc1c4ffb0a2a294c4b6439ab4c5035db88ddb200f56b4",
       "bfa4117cbbfca107589e7c102014cd0894e04fcee34145607b04bb7aae7ec19c",
       "19150a47f522b6833cce1dbbfd692e193e1d1dd7391f08a60b42dc9b09d56f61",
-      "a7f180f83558a7a0418660bb369dc3aff738205a5d6b3d6274b6b54202f8b16e"
+      "a7f180f83558a7a0418660bb369dc3aff738205a5d6b3d6274b6b54202f8b16e",
+      "8f33d33c7b9fb9b37d2d138f440ea268580ec531ea750a497ff951f5e321b6ad"
     ]
   },
   "docs:index": {
