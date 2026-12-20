@@ -190,10 +190,11 @@
     ]
   },
   "users@末言:index": {
-    "count": 2,
+    "count": 3,
     "ips": [
       "4b6fdf3d407f22816a248b670128c96eff140c43d4ac6701ceec042d620b67e5",
-      "4a449ea897cef4cd2ff5625a534e77ea0bff248d03dd181979feaa10ab1c0095"
+      "4a449ea897cef4cd2ff5625a534e77ea0bff248d03dd181979feaa10ab1c0095",
+      "2fa12bf85873d46999cca4489b83a330d18db9e936ca20bebf7220ea979690af"
     ]
   },
   "users@老武汉:index": {
