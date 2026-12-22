@@ -43,7 +43,7 @@
     ]
   },
   "copyright": {
-    "count": 14,
+    "count": 15,
     "ips": [
       "dacc8838ed78bf6ce54c1cfa8569b28446c6f69cccf3de097937758576d05df3",
       "4b6fdf3d407f22816a248b670128c96eff140c43d4ac6701ceec042d620b67e5",
@@ -58,7 +58,8 @@
       "10e4b7d3231d0471d59cf3d5d60bd805690ac208a7e9ea26f73de2fb367a84f6",
       "f5caacad3ca4eee8d4bbf2259cb940462b18c8bdb0e0cc51e0bb744a8995cd2c",
       "1afb53786000fc78bb7024e2b2cd4041cf86e310a7c9f114b70b5e0efc0e33a5",
-      "7897a35f7ebafe0f91fa55274ce1d9a6263f19b643b20d6b0dc3ff0e280f58d1"
+      "7897a35f7ebafe0f91fa55274ce1d9a6263f19b643b20d6b0dc3ff0e280f58d1",
+      "fa55e4aea6a0fe907a7e002b07e8d4287dfc39aeb67981f7a1605fe9392098cc"
     ]
   },
   "rules:admin": {
