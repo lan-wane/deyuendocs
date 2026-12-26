@@ -340,5 +340,11 @@
       "4c3447c283c99ccf23ead130ffdc69bc9e6f90ab8448a767b30f35db2b197e51",
       "81edd60ea6b835431b2d24177e35a167939eaa204cd18a338e5508de83229ee2"
     ]
+  },
+  "news:index": {
+    "count": 1,
+    "ips": [
+      "a0c7fbda0f37766444d5445d065d0ecd1665aaf55da0a1ed52c18c50b5266145"
+    ]
   }
 }
