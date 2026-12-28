@@ -34,7 +34,7 @@
     ]
   },
   "rules:index": {
-    "count": 9,
+    "count": 10,
     "ips": [
       "dacc8838ed78bf6ce54c1cfa8569b28446c6f69cccf3de097937758576d05df3",
       "e76be04489454f612bff906e4aadb18b747343c3496be5e8978e288759c33c9d",
@@ -44,7 +44,8 @@
       "bfc510a77e1a08d9d538e27059ee5006dca6a3b5f6bcd2c455dc6afb6b9c2c76",
       "d6823c4328c949263982bef5e31561bfaebaed3200f84dc4e09457e68c9fba06",
       "ed0ce090b34342ba6b2b0d7a11b1c90db2ae72dc6ee2b52e95b04dd28e92a4f1",
-      "1e13e6850e606cd791b1e2e0fb59ab148a9bc77a110d80308b25d1b422ad931e"
+      "1e13e6850e606cd791b1e2e0fb59ab148a9bc77a110d80308b25d1b422ad931e",
+      "69c63fe71b41ba02027790725a68b96a7c3c8caf55668c5752dde8291fcea85c"
     ]
   },
   "copyright": {
