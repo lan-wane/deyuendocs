@@ -286,7 +286,7 @@
     ]
   },
   "guide:商城权益卡与装扮": {
-    "count": 9,
+    "count": 10,
     "ips": [
       "f98829fae0c8d9c9406b58ab7dd999ca55e69864b7539eb7eb25047da81aaab4",
       "49b44df43f39788ed5ebea5acd4f112d73b3bc1870ba6ee4e293afd794df7f41",
@@ -296,7 +296,8 @@
       "649ca6f8ff5e24acb662d1fbd86ef8f27462e053fa4c5229b710b6952959f124",
       "05a6d0e8791418d6ca377d261cac47932f21223b111b6366ffee514af68128d9",
       "e0d383014417123146922f2e62daafa469849cede9c6f578dfc45f3a9e3bff5b",
-      "e98e438623f8ebba0f7714502b0b631235a20e7d079a9865ac7a5a79b1284fc2"
+      "e98e438623f8ebba0f7714502b0b631235a20e7d079a9865ac7a5a79b1284fc2",
+      "2a1feea9cbcbda49930ad95cfb5a50f939a43baa0e3d8fd6888973900a31b858"
     ]
   },
   "guide:商城购买结算": {
